@@ -1,0 +1,14 @@
+id: 93104b97-da19-491d-a00d-8cc2120eceff
+type: contracts
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    d0d26c72-086d-4adf-9c98-dff539a9dc12:
+      x: 140.5
+      y: 422
+name: NewContracts
+description: CommonDto
+children:
+- id: f1d0ca01-d682-4b21-873f-067d88e4dd2f
+  type: dto

@@ -1,0 +1,33 @@
+id: a6a54fb4-3660-4d64-96bf-6c0ca91fe5e3
+name: SoftwareSystem
+type: software-system
+description: This is a sample software system configuration for C4 model generation.
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    context:
+      x: 90.5
+      y: 280
+    container:
+      x: 379
+      y: 240.5
+    46463132-dc51-44eb-8b14-5175668a6fa6:
+      x: 90.5
+      y: 285.5
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 259.25
+    y: 377.5
+    width: 518.5
+    height: 755
+children:
+- id: d0d26c72-086d-4adf-9c98-dff539a9dc12
+  type: service
+- id: dc9050dd-f0eb-4e32-a3a4-ed2a3d492c3f
+  type: database
+- id: 4259e89f-f09d-42d9-b38c-000671d8981d
+  type: gateway
+- id: 7d416239-3694-4b5b-8420-2aadbea1a986
+  type: web-application
